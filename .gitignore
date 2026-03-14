@@ -1,0 +1,25 @@
+# Credenciales — NUNCA subir al repositorio
+.env
+
+# Reportes generados
+reports/
+
+# Archivos temporales del proyecto
+_get_chatid.py
+_poll_chatid.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Assets temporales
+assets/
